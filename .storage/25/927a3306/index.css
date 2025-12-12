@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 95%; /* #F2F2F2 */
+    --foreground: 210 14% 26%; /* #36454F */
+    --card: 0 0% 100%;
+    --card-foreground: 210 14% 26%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 14% 26%;
+    --primary: 211 45% 60%; /* #678DC6 */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 133 64% 72%; /* #88E788 */
+    --secondary-foreground: 210 14% 26%;
+    --muted: 0 0% 95%;
+    --muted-foreground: 210 14% 26%;
+    --accent: 326 100% 82%; /* #FFA4E5 */
+    --accent-foreground: 210 14% 26%;
+    --destructive: 354 70% 44%; /* #BF212F */
+    --destructive-foreground: 0 0% 100%;
+    --border: 211 45% 60%;
+    --input: 211 45% 60%;
+    --ring: 211 45% 60%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Oswald', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+}
+
+/* Custom scrollbar styles */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F2F2F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #678DC6;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5a7ab0;
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #678DC6 #F2F2F2;
+}
+
+/* Focus visible styles for accessibility */
+*:focus-visible {
+  outline: 2px solid #678DC6;
+  outline-offset: 2px;
+}
+
+/* Smooth transitions */
+* {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in-from-bottom {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-in {
+  animation: fade-in 0.5s ease-out;
+}
+
+.fade-in {
+  animation: fade-in 0.5s ease-out;
+}
+
+.slide-in-from-bottom-8 {
+  animation: slide-in-from-bottom 0.7s ease-out;
+}
+
+.duration-700 {
+  animation-duration: 0.7s;
+}
+
+.delay-300 {
+  animation-delay: 0.3s;
+}

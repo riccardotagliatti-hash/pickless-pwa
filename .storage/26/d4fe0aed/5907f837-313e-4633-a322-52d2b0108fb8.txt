@@ -1,0 +1,29 @@
+$ cd /workspace/shadcn-ui && pnpm add @supabase/supabase-js date-fns recharts
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Progress: resolved 57, reused 57, downloaded 0, added 0
+Progress: resolved 180, reused 180, downloaded 0, added 0
+Progress: resolved 392, reused 392, downloaded 0, added 0
+ WARN  1 deprecated subdependencies found: rollup-plugin-terser@7.0.2
+Progress: resolved 501, reused 427, downloaded 0, added 0
+Already up to date
+Progress: resolved 501, reused 427, downloaded 0, added 0, done
+
+Done in 7.8s
+$ cd /workspace/shadcn-ui && pnpm run lint
+
+
+> shadcnui@ lint /workspace/shadcn-ui
+> eslint --quiet ./src
+
+
+/workspace/shadcn-ui/src/lib/trophyEngine.ts
+   88:40  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  108:42  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  120:37  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  131:43  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  138:40  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  154:39  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+✖ 6 problems (6 errors, 0 warnings)
+
+ ELIFECYCLE  Command failed with exit code 1.

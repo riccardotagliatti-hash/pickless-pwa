@@ -1,0 +1,11 @@
+$ cd /workspace/shadcn-ui && pnpm add @supabase/supabase-js date-fns recharts
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Progress: resolved 57, reused 57, downloaded 0, added 0
+Progress: resolved 180, reused 180, downloaded 0, added 0
+Progress: resolved 392, reused 392, downloaded 0, added 0
+ WARN  1 deprecated subdependencies found: rollup-plugin-terser@7.0.2
+Progress: resolved 501, reused 427, downloaded 0, added 0
+Already up to date
+Progress: resolved 501, reused 427, downloaded 0, added 0, done
+
+Done in 7.8s

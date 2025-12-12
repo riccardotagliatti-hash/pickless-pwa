@@ -1,0 +1,12 @@
+$ cd /workspace/shadcn-ui
+$ cd /workspace/shadcn-ui && pnpm add @supabase/supabase-js date-fns recharts @radix-ui/react-slider
+
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Progress: resolved 31, reused 31, downloaded 0, added 0
+Progress: resolved 111, reused 111, downloaded 0, added 0
+Progress: resolved 413, reused 402, downloaded 0, added 0
+ WARN  1 deprecated subdependencies found: rollup-plugin-terser@7.0.2
+Already up to date
+Progress: resolved 501, reused 427, downloaded 0, added 0, done
+
+Done in 7.1s
